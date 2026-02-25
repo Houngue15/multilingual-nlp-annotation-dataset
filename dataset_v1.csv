@@ -1,0 +1,167 @@
+Multilingual_Sentiment & Intent Annotation Dataset;;;;;
+;;;;;
+ID;Message;Language;Sentiment;Intent;Toxicity
+1;Votre service est incroyable;FR;Positive;Normal;Non-Toxic
+2;Why is my order delayed?;EN;Negative;Question;Non-Toxic
+3;Je veux parler au responsable;FR;Negative;Request;Non-Toxic
+4;Thank you for the quick response;EN;Positive;Normal;Non-Toxic
+5;Cliquez ici pour gagner un iPhone;FR;Neutral;Spam;Non-Toxic
+6;The app keeps crashing;EN;Negative;Complaint;Non-Toxic
+7;Comment réinitialiser mon mot de passe ?;FR;Neutral;Question;Non-Toxic
+8;I'm very satisfied with the service;EN;Positive;Normal;Non-Toxic
+9;Service client inacceptable;FR;Negative;Complaint;Non-Toxic
+10;Can you help me please?;EN;Neutral;Request;Non-Toxic
+11;Offre spéciale limitée dans le temps;FR;Neutral;Spam;Non-Toxic
+12;This product is terrible;EN;Negative;Complaint;Toxic
+13;Merci pour votre assistance;FR;Positive;Normal;Non-Toxic
+14;Where can I download the invoice?;EN;Neutral;Question;Non-Toxic
+15;Je suis très déçu;FR;Negative;Complaint;Non-Toxic
+16;Great update, well done;EN;Positive;Normal;Non-Toxic
+17;Pourquoi ça ne fonctionne pas ?;FR;Negative;Question;Non-Toxic
+18;I need a refund immediately;EN;Negative;Request;Non-Toxic
+19;Livraison rapide, merci;FR;Positive;Normal;Non-Toxic
+20;Click here to claim your prize;EN;Neutral;Spam;Non-Toxic
+21;Le paiement a échoué encore;FR;Negative;Complaint;Non-Toxic
+22;How long does shipping take?;EN;Neutral;Question;Non-Toxic
+23;Excellent travail;FR;Positive;Normal;Non-Toxic
+24;I can't access my account;EN;Negative;Complaint;Non-Toxic
+25;Besoin d’assistance urgente;FR;Neutral;Request;Non-Toxic
+26;This is the best service ever;EN;Positive;Normal;Non-Toxic
+27;Problème technique persistant;FR;Negative;Complaint;Non-Toxic
+28;Could you send me the details?;EN;Neutral;Request;Non-Toxic
+29;Très satisfait de votre support;FR;Positive;Normal;Non-Toxic
+30;Win money fast by clicking here;EN;Neutral;Spam;Non-Toxic
+31;Votre service est nul;FR;Negative;Complaint;Toxic
+32;This is absolutely useless;EN;Negative;Complaint;Toxic
+33;Pouvez-vous vérifier ma commande ?;FR;Neutral;Request;Non-Toxic
+34;I appreciate your effort;EN;Positive;Normal;Non-Toxic
+35;Arrêtez de m'envoyer des emails;FR;Negative;Request;Non-Toxic
+36;You guys are incompetent;EN;Negative;Complaint;Toxic
+37;Comment suivre mon colis ?;FR;Neutral;Question;Non-Toxic
+38;Fast delivery, good job;EN;Positive;Normal;Non-Toxic
+39;Ce site est une arnaque;FR;Negative;Complaint;Toxic
+40;I hate this app;EN;Negative;Complaint;Toxic
+41;Merci pour la mise à jour;FR;Positive;Normal;Non-Toxic
+42;Where is my refund?;EN;Neutral;Question;Non-Toxic
+43;Service catastrophique;FR;Negative;Complaint;Toxic
+44;The support team helped me a lot;EN;Positive;Normal;Non-Toxic
+45;Cliquez ici pour une offre exclusive;FR;Neutral;Spam;Non-Toxic
+46;This is a scam website;EN;Negative;Complaint;Toxic
+47;Je veux modifier mon adresse;FR;Neutral;Request;Non-Toxic
+48;Can someone fix this issue?;EN;Neutral;Request;Non-Toxic
+49;Très bon service client;FR;Positive;Normal;Non-Toxic
+50;Worst experience ever;EN;Negative;Complaint;Toxic
+51;Pourquoi mon paiement est refusé ?;FR;Negative;Question;Non-Toxic
+52;Excellent platform;EN;Positive;Normal;Non-Toxic
+53;Votre équipe est incompétente;FR;Negative;Complaint;Toxic
+54;I need assistance with login;EN;Neutral;Request;Non-Toxic
+55;Offres incroyables disponibles maintenant;FR;Neutral;Spam;Non-Toxic
+56;This service sucks;EN;Negative;Complaint;Toxic
+57;Merci pour votre patience;FR;Positive;Normal;Non-Toxic
+58;How can I update my profile?;EN;Neutral;Question;Non-Toxic
+59;Application lente et frustrante;FR;Negative;Complaint;Non-Toxic
+60;Great support as always;EN;Positive;Normal;Non-Toxic
+61;Toujours le même problème…;FR;Negative;Complaint;Non-Toxic
+62;Amazing… it crashed again;EN;Negative;Complaint;Non-Toxic
+63;Puis-je avoir plus d’informations ?;FR;Neutral;Question;Non-Toxic
+64;This is disappointing;EN;Negative;Complaint;Non-Toxic
+65;Franchement vous abusez;FR;Negative;Complaint;Toxic
+66;Could you clarify this please?;EN;Neutral;Request;Non-Toxic
+67;Très bonne amélioration;FR;Positive;Normal;Non-Toxic
+68;I expected better from you;EN;Negative;Complaint;Non-Toxic
+69;Encore une erreur, incroyable;FR;Negative;Complaint;Non-Toxic
+70;Is this a joke?;EN;Negative;Complaint;Non-Toxic
+71;Merci pour la rapidité;FR;Positive;Normal;Non-Toxic
+72;Why does this keep happening?;EN;Negative;Complaint;Non-Toxic
+73;Votre système est vraiment mal conçu;FR;Negative;Complaint;Toxic
+74;Please send me the updated document;EN;Neutral;Request;Non-Toxic
+75;Je ne comprends pas votre logique;FR;Negative;Complaint;Non-Toxic
+76;This update ruined everything;EN;Negative;Complaint;Non-Toxic
+77;Service impeccable comme d’habitude;FR;Positive;Normal;Non-Toxic
+78;Seriously? Again?;EN;Negative;Complaint;Non-Toxic
+79;Publicité incroyable cliquez ici;FR;Neutral;Spam;Non-Toxic
+80;Your team clearly doesn’t care;EN;Negative;Complaint;Toxic
+81;J’aimerais un remboursement;FR;Neutral;Request;Non-Toxic
+82;Thank you for fixing the issue;EN;Positive;Normal;Non-Toxic
+83;C’est fatigant à la fin;FR;Negative;Complaint;Non-Toxic
+84;This is not acceptable;EN;Negative;Complaint;Non-Toxic
+85;Pouvez-vous m'expliquer ce retard ?;FR;Negative;Question;Non-Toxic
+86;Great, another bug…;EN;Negative;Complaint;Non-Toxic
+87;Travail remarquable;FR;Positive;Normal;Non-Toxic
+88;I’m starting to regret this purchase;EN;Negative;Complaint;Non-Toxic
+89;Offre limitée 90% de réduction;FR;Neutral;Spam;Non-Toxic
+90;This was handled very professionally;EN;Positive;Normal;Non-Toxic
+91;Encore un bug, quelle surprise;FR;Negative;Complaint;Non-Toxic
+92;This feature makes no sense;EN;Negative;Complaint;Non-Toxic
+93;Puis-je modifier ma réservation ?;FR;Neutral;Question;Non-Toxic
+94;I really appreciate your help;EN;Positive;Normal;Non-Toxic
+95;Vous compliquez tout inutilement;FR;Negative;Complaint;Toxic
+96;Could you update me on the status?;EN;Neutral;Request;Non-Toxic
+97;Très satisfait de la rapidité;FR;Positive;Normal;Non-Toxic
+98;This delay is unacceptable;EN;Negative;Complaint;Non-Toxic
+99;Franchement c’est du grand n’importe quoi;FR;Negative;Complaint;Toxic
+100;Is anyone actually checking this?;EN;Negative;Complaint;Non-Toxic
+101;Merci pour votre efficacité;FR;Positive;Normal;Non-Toxic
+102;I need clarification on this point;EN;Neutral;Request;Non-Toxic
+103;Service décevant une fois de plus;FR;Negative;Complaint;Non-Toxic
+104;This is poorly designed;EN;Negative;Complaint;Toxic
+105;Où puis-je trouver les conditions générales ?;FR;Neutral;Question;Non-Toxic
+106;Great support team;EN;Positive;Normal;Non-Toxic
+107;Je trouve ça un peu exagéré;FR;Negative;Complaint;Non-Toxic
+108;Why would you release something like this?;EN;Negative;Complaint;Non-Toxic
+109;Promotion exceptionnelle disponible;FR;Neutral;Spam;Non-Toxic
+110;Your system is a mess;EN;Negative;Complaint;Toxic
+111;Je souhaite annuler ma commande;FR;Neutral;Request;Non-Toxic
+112;Thank you for resolving the issue quickly;EN;Positive;Normal;Non-Toxic
+113;C’est franchement pas professionnel;FR;Negative;Complaint;Toxic
+114;This doesn’t look right;EN;Negative;Complaint;Non-Toxic
+115;Pouvez-vous confirmer la réception ?;FR;Neutral;Request;Non-Toxic
+116;Another brilliant decision…;EN;Negative;Complaint;Non-Toxic
+117;Travail propre et efficace;FR;Positive;Normal;Non-Toxic
+118;I’m not impressed;EN;Negative;Complaint;Non-Toxic
+119;Gagnez de l’argent facilement ici;FR;Neutral;Spam;Non-Toxic
+120;This was handled poorly;EN;Negative;Complaint;Non-Toxic
+121;Toujours aussi efficace, bravo;FR;Positive;Normal;Non-Toxic
+122;This keeps getting worse;EN;Negative;Complaint;Non-Toxic
+123;Puis-je changer mon mot de passe ?;FR;Neutral;Question;Non-Toxic
+124;Thank you for the clarification;EN;Positive;Normal;Non-Toxic
+125;Vous ne faites vraiment aucun effort;FR;Negative;Complaint;Toxic
+126;Can you please resend the file?;EN;Neutral;Request;Non-Toxic
+127;Très bonne expérience utilisateur;FR;Positive;Normal;Non-Toxic
+128;This makes absolutely no sense;EN;Negative;Complaint;Non-Toxic
+129;Encore raté…;FR;Negative;Complaint;Non-Toxic
+130;Is this supposed to work?;EN;Negative;Complaint;Non-Toxic
+131;Merci pour votre disponibilité;FR;Positive;Normal;Non-Toxic
+132;I expected something more professional;EN;Negative;Complaint;Non-Toxic
+133;C’est inutilement compliqué;FR;Negative;Complaint;Non-Toxic
+134;This is a complete disaster;EN;Negative;Complaint;Toxic
+135;Où est passé mon paiement ?;FR;Negative;Question;Non-Toxic
+136;Great job on the update;EN;Positive;Normal;Non-Toxic
+137;Franchement c’est fatigant;FR;Negative;Complaint;Non-Toxic
+138;Why is this still not fixed?;EN;Negative;Question;Non-Toxic
+139;Cliquez ici pour profiter de l’offre;FR;Neutral;Spam;Non-Toxic
+140;Your support is useless;EN;Negative;Complaint;Toxic
+141;Je souhaite obtenir un remboursement;FR;Neutral;Request;Non-Toxic
+142;Thank you for your patience;EN;Positive;Normal;Non-Toxic
+143;Ce n’est vraiment pas sérieux;FR;Negative;Complaint;Toxic
+144;This could have been handled better;EN;Negative;Complaint;Non-Toxic
+145;Pouvez-vous me rappeler ?;FR;Neutral;Request;Non-Toxic
+146;Brilliant execution… not;EN;Negative;Complaint;Toxic
+147;Très satisfait du service;FR;Positive;Normal;Non-Toxic
+148;I’m disappointed but not surprised;EN;Negative;Complaint;Non-Toxic
+149;Offre exceptionnelle limitée;FR;Neutral;Spam;Non-Toxic
+150;This solution works perfectly;EN;Positive;Normal;Non-Toxic
+151;;;;;
+152;;;;;
+153;;;;;
+154;;;;;
+155;;;;;
+156;;;;;
+157;;;;;
+158;;;;;
+159;;;;;
+160;;;;;
+161;;;;;
+162;;;;;
+163;;;;;
+164;;;;;
